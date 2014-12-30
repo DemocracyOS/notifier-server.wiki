@@ -1,0 +1,1 @@
+Visit [our official website](http://democracyos.org) - Developed by [Net Democracy](http://democraciaenred.org/) and forked from [likeastore/notifier](https://github.com/likeastore/notifier)
