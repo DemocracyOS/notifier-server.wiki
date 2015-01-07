@@ -24,9 +24,7 @@ Not supported. Please address your complaints directly to Mr. Stallman.
 ## Running a production environment
 
 1. Configure your [environment variables](https://github.com/DemocracyOS/notifier/wiki/Environment-variables) for production.
-2. From the project's root path, you need to run:
-  1. `npm install` to install node dependencies.
-  2. `node app.js` to run the app.
+2. From the project's root path, you need to run `make` and you're all set.
 
 If you're running other node services in the same server and you can't compromise `NODE_PATH` as an env variable, just prepend `NODE_PATH=.` to the `make` command.
 
@@ -42,4 +40,4 @@ Finally, check your [environment variables](https://github.com/DemocracyOS/notif
 
 ## Creating custom notifications
 
-TBD
+Please refer to our [README.md](https://github.com/DemocracyOS/notifier/blob/development/README.md) for specific instructions and samples for custom notifications.
