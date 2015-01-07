@@ -4,3 +4,4 @@ Welcome to the `notifier` wiki!
 
 ## Guides
 * [Installation](https://github.com/DemocracyOS/notifier/wiki/Installation)
+* [Environment variables](https://github.com/DemocracyOS/notifier/wiki/Environment-variables)
