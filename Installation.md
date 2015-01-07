@@ -23,7 +23,7 @@ Not supported. Please address your complaints directly to Mr. Stallman.
 
 ## Running a production environment
 
-1. Configure your [environment variables](https://github.com/DemocracyOS/notifier/wiki/Environment-variables) for production; specifically, set `NODE_ENV` to `production`
+1. Configure your [environment variables](https://github.com/DemocracyOS/notifier/wiki/Environment-variables) for production.
 2. From the project's root path, you need to run:
   1. `npm install` to install node dependencies.
   2. `node app.js` to run the app.
