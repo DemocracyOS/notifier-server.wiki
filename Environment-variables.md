@@ -4,7 +4,7 @@ In order to run `notifier` in a prodution environment, some configuration is nee
 
 * `PORT`: port where `notifier` will be listening. Defaults to `9001`
 * `LOCALE`: i18n locale to consider for templates. Refer to [source/translations/lib](https://github.com/DemocracyOS/notifier/tree/development/source/translations/lib) to see which locales are currently supported.
-* `MONGO_CONNECTION`: mongo URI to persist notifications and fetch user preferences. For `DemocracyOS` notifications, use the same database.
+* `MONGO_CONNECTION`: URL to your [MongoDB](https://www.mongodb.org/) solution to persist notifications and fetch user preferences. For `DemocracyOS` notifications, use the same database where users are persisted.
 * `ACCESS_TOKEN`: API key for `notifier` clients.
 
 ## Services
